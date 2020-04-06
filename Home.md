@@ -10,6 +10,6 @@ Within its code you can find a sample of:
 
 At the moment I upload it here it has been successfully tested on Android v7 and Android v9, anyway since it is unofficially using a website from a private company there is no way to be assured that due to changes on this website or its security policy it will be working in the future.
 
-If you are looking for compiled builds (ready to use apk) browse ControlloGiga/MSLibrary/Resources/ and check for zip files.
+If you are looking for compiled builds (ready to use apk) browse [ControlloGiga/MSLibrary/Resources](https://github.com/alessandro-lion/ControlloGiga/tree/master/MSLibrary/Resources) and check for zip files.
 
 
